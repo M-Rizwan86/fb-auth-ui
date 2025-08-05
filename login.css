@@ -1,0 +1,76 @@
+.seconddiv {
+            min-height: 100vh;
+        }
+
+        .firstdiv {
+            min-height: 100vh;
+        }
+
+        .firstdiv h2 {
+            font-weight: 700;
+            font-size: 70px;
+            color: #1877F2;
+        }
+
+        .firstdiv p {
+            font-size: 25px;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        .green {
+            background-color: white;
+            padding: 20px 0px;
+            border-radius: 10px;
+        }
+
+        input {
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            background-color: white;
+            font-size: 20px;
+        }
+
+        .loginbtn {
+            background-color: #1877F2;
+            color: white;
+            font-size: 20px;
+            border-radius: 5px;
+            border: none;
+            padding: 15px 30px;
+            font-weight: 500;
+        }
+
+        .registerbtn {
+            background-color: #42B72A;
+            color: white;
+            font-size: 18px;
+            font-weight: 500;
+            border-radius: 5px;
+            border: none;
+            padding: 15px 15px;
+        }
+
+        a {
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        @media (max-width: 768px) {
+            .firstdiv {
+                min-height: 400px;
+                padding: 20px;
+            }
+            .seconddiv {
+                min-height: 100px;
+            }
+            .firstdiv h2 {
+                font-size: 50px;
+                text-align: center;
+            }
+
+            .firstdiv p {
+                font-size: 20px;
+                text-align: center;
+            }
+        }
