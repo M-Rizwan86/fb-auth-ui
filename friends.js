@@ -51,25 +51,18 @@ showFriend();
 
 function removeFriend(userId) {
   if (loggedInUser.friends) {
-    // Step 1: Find the index of the friend ID
     let index = loggedInUser.friends.indexOf(userId);
-
-    // Step 2: If it exists, remove it using splice
+    console.log(index)
     if (index !== -1) {
       loggedInUser.friends.splice(index, 1);
     }
-
-    // Step 3: Save updated loggedUser in localStorage
     localStorage.setItem("loggedUser", JSON.stringify(loggedInUser));
 
-    // Step 4: Also update in full users array
     let userIndex = users.findIndex(user => user.id === loggedInUser.id);
     if (userIndex !== -1) {
       users[userIndex] = loggedInUser;
       localStorage.setItem("user", JSON.stringify(users));
     }
   }
-
-  // Step 5: Refresh UI
   showFriend();
 }

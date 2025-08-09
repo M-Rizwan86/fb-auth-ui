@@ -9,6 +9,8 @@ class Person {
         this.fullname = fullname;
         this.email = email;
         this.password = password;
+        this.friends = [];
+        this.posts = [];
     }
 }
 
